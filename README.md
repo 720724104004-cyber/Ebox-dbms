@@ -1,2 +1,1 @@
-# Ebox-dbms
-Ebox-dbms Description 
+# Ebox-DBMS
